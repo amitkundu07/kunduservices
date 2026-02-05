@@ -1,0 +1,8 @@
+{
+  "name": "Kundu Services - Directed by Amit Kundu",
+  "description": "A high-end multi-disciplinary business conglomerate specializing in digital marketing, software development, infrastructure, and luxury hospitality.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
